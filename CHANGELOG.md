@@ -1,3 +1,14 @@
+## 1.38.3 (2026-12-01)
+
+### Dependency updates
+
+- update dependency gradle to v9.9.3 (#32) ([489ce](https://github.com/tomasbjerre/violation-comments-to-bitbucket-cloud-command-line/commit/489ceee1d0e41a2) renovate[bot])  
+- update dependency se.bjurr.violations:violations-lib to v3.0.4 (#33) ([45072](https://github.com/tomasbjerre/violation-comments-to-bitbucket-cloud-command-line/commit/45072aa4402bf04) renovate[bot])  
+- update dependency gradle to v9.9.2 (#31) ([dd22c](https://github.com/tomasbjerre/violation-comments-to-bitbucket-cloud-command-line/commit/dd22cbfd08649d7) renovate[bot])  
+- update dependency gradle to v9.9.1 (#30) ([e5b4f](https://github.com/tomasbjerre/violation-comments-to-bitbucket-cloud-command-line/commit/e5b4fd8c138cf1b) renovate[bot])  
+- update dependency gradle to v9.9.0 (#29) ([23853](https://github.com/tomasbjerre/violation-comments-to-bitbucket-cloud-command-line/commit/2385397b635c0a0) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-command-shadow to v2.4.5 (#28) ([1a0cd](https://github.com/tomasbjerre/violation-comments-to-bitbucket-cloud-command-line/commit/1a0cd6274e3ecbe) renovate[bot])  
+- update dependency se.bjurr.violations:violation-comments-to-bitbucket-cloud-lib to v2.2.3 (#27) ([430d2](https://github.com/tomasbjerre/violation-comments-to-bitbucket-cloud-command-line/commit/430d2f0f9c12bc6) renovate[bot])  
 ## 1.38.2 (2026-10-28)
 
 ### Dependency updates
